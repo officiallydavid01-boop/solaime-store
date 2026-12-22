@@ -33,29 +33,57 @@ export default function HomePage() {
         A NEW STANDARD OF BEAUTY · WELCOME TO SOLAIME
       </div>
 
-      <header className="site-header">
-        <a href="#" className="logo">
-          SOLAIME<span>.</span>
-          <small>HAIR & BEAUTY</small>
-        </a>
 
-        <nav className="desktop-nav">
-          <a href="#">Home</a>
-          <a href="#shop">Shop</a>
-          <a href="#collections">Collections</a>
-          <a href="#story">Our Story</a>
-          <a href="#contact">Contact</a>
-        </nav>
+<header className="lux-header">
+  <a href="#" className="lux-logo" aria-label="SOLAIME home">
+    <img
+      src="/solaime-logo.png"
+      alt="SOLAIME Salon and Brand"
+    />
+  </a>
 
-        <div className="header-actions">
-          <a href="#shop" className="shop-icon">
-            Shop <span>↗</span>
-          </a>
-          <button className="menu-button" aria-label="Open menu">
-            ☰
-          </button>
-        </div>
-      </header>
+  <nav className="lux-nav" aria-label="Main navigation">
+    <a href="#" className="active">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#collections">Collections</a>
+    <a href="#story">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div className="lux-actions">
+    <a href="#shop" className="lux-bag" aria-label="Explore the shop">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M5 8h14l1 13H4L5 8Z" />
+        <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+      </svg>
+      <span>SHOP</span>
+    </a>
+
+    <details className="lux-mobile-menu">
+      <summary aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+      </summary>
+
+      <nav aria-label="Mobile navigation">
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#story">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
 
       <section className="hero">
         <div className="hero-content">

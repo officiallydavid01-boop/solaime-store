@@ -897,3 +897,236 @@ h6 {
     font-size: 8px;
   }
 }
+
+/* =====================================
+   SOLAIME — ROYAL LUXURY NAVIGATION
+===================================== */
+
+.lux-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  min-height: 112px;
+  padding: 12px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  background: #310819;
+  border-bottom: 1px solid rgba(198, 163, 107, 0.22);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.16);
+}
+
+.lux-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: 170px;
+  height: 88px;
+  overflow: hidden;
+}
+
+.lux-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.lux-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 3vw, 42px);
+}
+
+.lux-nav a {
+  position: relative;
+  color: #e8d4c0;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  transition: color 300ms ease;
+}
+
+.lux-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+  width: 0;
+  height: 1px;
+  background: #c6a36b;
+  transition: width 300ms ease;
+}
+
+.lux-nav a:hover,
+.lux-nav a.active {
+  color: #c6a36b;
+}
+
+.lux-nav a:hover::after,
+.lux-nav a.active::after {
+  width: 100%;
+}
+
+.lux-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.lux-bag {
+  min-height: 43px;
+  padding: 0 19px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid rgba(198, 163, 107, 0.65);
+  color: #d9b77f;
+  font-size: 10px;
+  letter-spacing: 2px;
+  transition: all 300ms ease;
+}
+
+.lux-bag svg {
+  width: 19px;
+  height: 19px;
+}
+
+.lux-bag:hover {
+  background: #c6a36b;
+  color: #310819;
+}
+
+.lux-mobile-menu {
+  display: none;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 900px) {
+  .lux-header {
+    min-height: 88px;
+    padding: 8px 5%;
+  }
+
+  .lux-logo {
+    width: 145px;
+    height: 72px;
+  }
+
+  .lux-nav {
+    gap: 16px;
+  }
+
+  .lux-nav a {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 680px) {
+  .lux-header {
+    min-height: 82px;
+    padding: 7px 18px;
+    gap: 12px;
+  }
+
+  .lux-logo {
+    width: 130px;
+    height: 68px;
+  }
+
+  .lux-nav {
+    display: none;
+  }
+
+  .lux-actions {
+    gap: 14px;
+  }
+
+  .lux-bag {
+    min-height: 38px;
+    padding: 0 12px;
+    gap: 7px;
+    font-size: 9px;
+  }
+
+  .lux-bag svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .lux-mobile-menu {
+    display: block;
+    position: relative;
+  }
+
+  .lux-mobile-menu summary {
+    width: 39px;
+    height: 39px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid rgba(198, 163, 107, 0.55);
+    list-style: none;
+    cursor: pointer;
+  }
+
+  .lux-mobile-menu summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .lux-mobile-menu summary span {
+    display: block;
+    width: 17px;
+    height: 1px;
+    background: #d9b77f;
+    transition: transform 250ms ease;
+  }
+
+  .lux-mobile-menu[open] summary span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .lux-mobile-menu[open] summary span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  .lux-mobile-menu nav {
+    position: absolute;
+    top: 53px;
+    right: 0;
+    width: 230px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    background: #310819;
+    border: 1px solid rgba(198, 163, 107, 0.35);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  }
+
+  .lux-mobile-menu nav a {
+    padding: 13px 8px;
+    color: #ead8c5;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(198, 163, 107, 0.12);
+  }
+
+  .lux-mobile-menu nav a:last-child {
+    border-bottom: none;
+  }
+
+  .lux-mobile-menu nav a:hover {
+    color: #c6a36b;
+  }
+}
